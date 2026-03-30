@@ -1,0 +1,309 @@
+ body {
+     background-color: #121212;
+     width: 100%;
+     height: 100%;
+     padding: 0px;
+     margin: 0px;
+     color: #E1E1E1;
+
+ }
+
+ #root {
+     background-color: #121212;
+     width: 100%;
+     height: 100%;
+     padding: 0px;
+     margin: 0px;
+     color: #E1E1E1;
+ }
+
+ .logo {
+     height: 6em;
+     padding: 1.5em;
+     will-change: filter;
+     transition: filter 300ms;
+ }
+
+ .logo:hover {
+     filter: drop-shadow(0 0 2em #646cffaa);
+ }
+
+ .logo.react:hover {
+     filter: drop-shadow(0 0 2em #61dafbaa);
+ }
+
+ @keyframes logo-spin {
+     from {
+         transform: rotate(0deg);
+     }
+
+     to {
+         transform: rotate(360deg);
+     }
+ }
+
+ @media (prefers-reduced-motion: no-preference) {
+     a:nth-of-type(2) .logo {
+         animation: logo-spin infinite 20s linear;
+     }
+ }
+
+ .card {
+     padding: 2em;
+ }
+
+ .read-the-docs {
+     color: #888;
+ }
+
+ body {
+     width: 100%;
+     height: 100%;
+ }
+
+ .background-base {
+     background-color: #121212;
+     width: 100%;
+     height: 100%;
+     padding: 0px;
+     margin: 0px;
+     color: #E1E1E1;
+ }
+
+ section {
+     padding: 40px 40px
+ }
+
+ .space-between {
+     display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+ }
+
+ .btn {
+     color: #fff;
+     border-radius: 10px;
+     min-width: 7em;
+     min-height: 2.5em;
+     text-decoration: none;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     transition: 200ms ease-in-out;
+     cursor: pointer;
+ }
+
+ .search {
+     background-color: #121212;
+     border: 1px solid #2C2C2C;
+ }
+
+ .btn.search:hover {
+     background-color: #1E1E1E;
+ }
+
+ .primary {
+     background-color: #7B2CBF;
+     border: 1px solid #2C2C2C;
+ }
+
+ .btn.primary:hover {
+     background-color: #9D4EDD;
+ }
+
+ .nav-bar-header {
+     padding: 10px 50px;
+     background-color: #1A1A1A;
+     backdrop-filter: blur(12px);
+     color: #fff;
+     margin: 0px;
+     top: 0;
+     left: 0;
+     right: 0;
+     position: fixed;
+     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+     /* Branco com 10% de opacidade */
+ }
+
+ .border-sections {
+     border: 1px solid rgba(255, 255, 255, 0.1);
+
+ }
+
+ .link-header {
+     color: #A0A0A0;
+     text-decoration: none;
+     transition: 200ms ease-in-out;
+ }
+
+ .link-header:hover {
+     font-size: 18px;
+     color: #BB86FC;
+     text-decoration: underline;
+     cursor: pointer;
+ }
+
+ .row {
+     display: flex;
+     flex-direction: row;
+ }
+
+ .padding-content {
+     padding: 80px 50px;
+ }
+
+ .col {
+     flex: 1;
+ }
+
+ .content-center {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .gap-md {
+     gap: 40px;
+ }
+
+ .gap-lg {
+     gap: 80px;
+ }
+
+ .content-right {
+     display: flex;
+     justify-content: right;
+     align-items: center;
+ }
+
+ .direction-column {
+     flex-direction: column;
+ }
+
+ .img-profile {
+     width: 200px;
+     height: 200px;
+     border-radius: 50%;
+     background-image: url('src/pablo_eu.jpg');
+     background-size: cover;
+     background-position: center;
+ }
+
+ .card {
+     background-color: #1E1E1E;
+ }
+
+ .input-form {
+     width: 100%;
+     padding: 10px 16px;
+     background-color: #1E1E1E;
+     border: 1px solid #2C2C2C;
+     border-radius: 8px;
+     color: #E1E1E1;
+     font-size: 16px;
+     transition: all 0.3s ease;
+     outline: none;
+ }
+
+ .input-search {
+     width: 100%;
+     padding: 10px 16px;
+     background-color: #121212;
+     border: 2px solid #2C2C2C;
+     border-radius: 8px;
+     color: #E1E1E1;
+     font-size: 16px;
+     transition: all 0.3s ease;
+     outline: none;
+ }
+
+ .input-search:focus-visible {
+     box-shadow: 1px 1px 5px 2px rgba(0, 0, 0, 0.75);
+     -webkit-box-shadow: 1px 1px 5px 2px rgba(0, 0, 0, 0.75);
+     -moz-box-shadow: 1px 1px 5px 2px rgba(0, 0, 0, 0.75);
+ }
+
+ .btn-group {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 10px;
+ }
+
+ .parallax-projects {
+     height: 120px;
+     /* Aumentei um pouco para o efeito ser perceptível */
+     background-image: url('https://thumbs.dreamstime.com/b/c%C3%B3digo-fonte-e-papel-de-parede-do-desktop-pela-linguagem-programa%C3%A7%C3%A3o-com-codi-124934932.jpg');
+
+     /* Efeito Parallax */
+     background-attachment: fixed;
+     background-position: center;
+     background-size: cover;
+     /* Garante que preencha tudo sem distorcer */
+ }
+
+ .title-parallax-projects {
+     font-size: 100px;
+     border: 1px black;
+ }
+
+ .hidden {
+     display: none;
+ }
+
+ .toast-title {
+     margin: 0px;
+ }
+
+ .toast-text {
+     margin-top: 12px;
+ }
+
+ .toast {
+     position: fixed;
+     top: 15px;
+     right: 15px;
+     min-width: 13em;
+     min-height: 1.5em;
+     max-width: 12em;
+     z-index: 99;
+     transition: 200ms ease-in-out;
+     text-wrap: balance;
+
+ }
+
+ .toast-close {
+     position: fixed;
+     right: 20px;
+     top: 20px;
+ }
+
+ /* Erro crítico ou interrupção */
+ .danger {
+     /* 0.8 representa 80% de opacidade */
+     background-color: rgba(253, 232, 232, 0.8);
+     color: #9b1c1c;
+     border: 1px solid #f8b4b4;
+     padding: 10px;
+     border-radius: 4px;
+     backdrop-filter: blur(4px);
+     /* Opcional: desfoca o que está atrás */
+ }
+
+ .warning {
+     background-color: rgba(254, 243, 199, 0.8);
+     color: #92400e;
+     border: 1px solid #fcd34d;
+     padding: 10px;
+     border-radius: 4px;
+     backdrop-filter: blur(4px);
+ }
+
+ .success {
+     background-color: rgba(222, 247, 236, 0.8);
+     color: #03543f;
+     border: 1px solid #84e1bc;
+     padding: 10px;
+     border-radius: 4px;
+     backdrop-filter: blur(4px);
+ }
